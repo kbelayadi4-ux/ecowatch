@@ -9,6 +9,7 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 ## Recently Completed
 
 - [x] Base Next.js 16 setup with App Router
+- [x] Build offline (removed Google Fonts dependency) pour partage
 - [x] TypeScript + Tailwind CSS 4
 - [x] **EcoWatch app complète** – Application mobile-first de signalement environnemental
   - Authentification par numéro de téléphone tunisien (sans +216)
